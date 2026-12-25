@@ -1,0 +1,66 @@
+{
+  "itemGroup.copycatsarches": "Create: Copycats+ Arches",
+
+  "block.copycatsarches.copycat_arch": "Copycat Arch",
+  "block.copycatsarches.copycat_arch_layer": "Copycat Arch Layer",
+  "block.copycatsarches.copycat_vertical_arch": "Copycat Vertical Arch",
+  "block.copycatsarches.copycat_vertical_arch_layer": "Copycat Vertical Arch Layer",
+  "block.copycatsarches.copycat_pixel_arch": "Copycat Pixel Arch",
+  "block.copycatsarches.copycat_pixel_arch_layer": "Copycat Pixel Arch Layer",
+  "block.copycatsarches.copycat_pixel_vertical_arch": "Copycat Pixel Vertical Arch",
+  "block.copycatsarches.copycat_pixel_vertical_arch_layer": "Copycat Pixel Vertical Arch Layer",
+
+  "block.copycatsarches.copycat_arch.tooltip.summary": "A _concave curved arch_ copycat supporting _1x1, 2x2, 3x3, 1x2, and 2x1_ spans with adjustable edge collar thickness.",
+  "block.copycatsarches.copycat_arch.tooltip.condition1": "Shift + Scroll / [V], [B], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_arch.tooltip.behaviour1": "Cycles _Arch Span_, individual segments, and _Edge Thickness_ (up to _8px Slab_, max 14px).",
+  "block.copycatsarches.copycat_arch.tooltip.condition2": "Empty hand R-click / [G] on placed block",
+  "block.copycatsarches.copycat_arch.tooltip.behaviour2": "Cycles segment shape (empty frame R-click) or _Edge Thickness_ ([G] in-world).",
+
+  "block.copycatsarches.copycat_arch_layer.tooltip.summary": "A _stackable 2px-thick arch rib_ for recessed arch frames, stepped archivolts, and slab-matched borders.",
+  "block.copycatsarches.copycat_arch_layer.tooltip.condition1": "Shift + Scroll / [V], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_arch_layer.tooltip.behaviour1": "Cycles _Arch Span_ and _Edge Profile_ (0px, 4px, 8px Slab). R-click inner face to stack up to 8 layers.",
+
+  "block.copycatsarches.copycat_vertical_arch.tooltip.summary": "A _horizontally curved arch_ for rounding wall corners, pillars, and circular rooms.",
+  "block.copycatsarches.copycat_vertical_arch.tooltip.condition1": "Shift + Scroll / [V], [B], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_vertical_arch.tooltip.behaviour1": "Cycles _Arch Span_, individual segments, and _Edge Thickness_ (up to _8px Slab_, max 14px).",
+  "block.copycatsarches.copycat_vertical_arch.tooltip.condition2": "Empty hand [G] on placed block",
+  "block.copycatsarches.copycat_vertical_arch.tooltip.behaviour2": "Cycles _Edge Thickness_ on placed blocks without losing material.",
+
+  "block.copycatsarches.copycat_vertical_arch_layer.tooltip.summary": "A _stackable 2px-tall horizontal curve_ for rounded slabs, steps, and curved molding.",
+  "block.copycatsarches.copycat_vertical_arch_layer.tooltip.condition1": "Shift + Scroll / [V], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_vertical_arch_layer.tooltip.behaviour1": "Cycles _Arch Span_ and _Edge Profile_ (0px, 4px, 8px Slab). R-click top/bottom face to stack up to 8 layers.",
+
+  "block.copycatsarches.copycat_pixel_arch.tooltip.summary": "A _2px pixel-stepped concave arch_ copycat matching Minecraft sprite curves across _1x1, 2x2, 3x3, 1x2, and 2x1_ spans.",
+  "block.copycatsarches.copycat_pixel_arch.tooltip.condition1": "Shift + Scroll / [V], [B], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_pixel_arch.tooltip.behaviour1": "Cycles _Arch Span_, individual segments, and _Edge Thickness_ (up to _8px Slab_, max 14px).",
+  "block.copycatsarches.copycat_pixel_arch.tooltip.condition2": "Empty hand R-click / [G] on placed block",
+  "block.copycatsarches.copycat_pixel_arch.tooltip.behaviour2": "Cycles segment shape (empty frame R-click) or _Edge Thickness_ ([G] in-world).",
+
+  "block.copycatsarches.copycat_pixel_arch_layer.tooltip.summary": "A _stackable 2px-thick pixel-stepped arch rib_ for stepped archivolts, recessed frames, and slab-matched borders.",
+  "block.copycatsarches.copycat_pixel_arch_layer.tooltip.condition1": "Shift + Scroll / [V], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_pixel_arch_layer.tooltip.behaviour1": "Cycles _Arch Span_ and _Edge Profile_ (0px, 4px, 8px Slab). R-click inner face to stack up to 8 layers.",
+
+  "block.copycatsarches.copycat_pixel_vertical_arch.tooltip.summary": "A _2px pixel-stepped horizontal arch_ for rounded corners, towers, and circular rooms in classic Minecraft proportions.",
+  "block.copycatsarches.copycat_pixel_vertical_arch.tooltip.condition1": "Shift + Scroll / [V], [B], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_pixel_vertical_arch.tooltip.behaviour1": "Cycles _Arch Span_, individual segments, and _Edge Thickness_ (up to _8px Slab_, max 14px).",
+  "block.copycatsarches.copycat_pixel_vertical_arch.tooltip.condition2": "Empty hand [G] on placed block",
+  "block.copycatsarches.copycat_pixel_vertical_arch.tooltip.behaviour2": "Cycles _Edge Thickness_ on placed blocks without losing material.",
+
+  "block.copycatsarches.copycat_pixel_vertical_arch_layer.tooltip.summary": "A _stackable 2px-tall pixel-stepped horizontal curve_ for stepped slabs, steps, and curved molding.",
+  "block.copycatsarches.copycat_pixel_vertical_arch_layer.tooltip.condition1": "Shift + Scroll / [V], Ctrl + Scroll / [G]",
+  "block.copycatsarches.copycat_pixel_vertical_arch_layer.tooltip.behaviour1": "Cycles _Arch Span_ and _Edge Profile_ (0px, 4px, 8px Slab). R-click top/bottom face to stack up to 8 layers.",
+
+  "key.categories.copycatsarches": "Copycats+ Arches",
+  "key.copycatsarches.cycle_span": "Cycle Arch Span",
+  "key.copycatsarches.cycle_segment": "Cycle Arch Segment",
+  "key.copycatsarches.cycle_edge": "Cycle Arch Edge Thickness",
+
+  "message.copycatsarches.span_full": "Arch Span: %s (Full Curve)",
+  "message.copycatsarches.span_segment": "Arch Span: %s [Segment %s/%s]",
+  "message.copycatsarches.span_full_edge": "Arch Span: %s (Full Curve) | Edge: %s",
+  "message.copycatsarches.span_segment_edge": "Arch Span: %s [Segment %s/%s] | Edge: %s",
+  "message.copycatsarches.edge_px": "%spx",
+  "message.copycatsarches.edge_slab": "8px (Slab)",
+  "message.copycatsarches.placed_edge": "Arch Edge Thickness: %spx",
+  "message.copycatsarches.placed_edge_slab": "Arch Edge Thickness: 8px (Slab)"
+}

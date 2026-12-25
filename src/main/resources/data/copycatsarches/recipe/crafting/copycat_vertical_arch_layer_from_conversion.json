@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "copycatsarches:copycat_arch_layer"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "copycatsarches:copycat_vertical_arch_layer"
+  }
+}

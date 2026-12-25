@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "copycatsarches:copycat_pixel_vertical_arch"
+  },
+  "result": {
+    "count": 1,
+    "id": "copycatsarches:copycat_vertical_arch"
+  }
+}

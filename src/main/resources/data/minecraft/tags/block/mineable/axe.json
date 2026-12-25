@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "copycatsarches:copycat_arch",
+    "copycatsarches:copycat_arch_layer",
+    "copycatsarches:copycat_vertical_arch",
+    "copycatsarches:copycat_vertical_arch_layer",
+    "copycatsarches:copycat_pixel_arch",
+    "copycatsarches:copycat_pixel_arch_layer",
+    "copycatsarches:copycat_pixel_vertical_arch",
+    "copycatsarches:copycat_pixel_vertical_arch_layer"
+  ]
+}
